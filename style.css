@@ -1810,3 +1810,57 @@ html[lang="ja"] h3 {
     padding: 20px;
   }
 }
+/* Professional Credential */
+.professional-credential {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  max-width: 620px;
+  margin: 36px auto 0;
+  padding: 20px 24px;
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  border-radius: 12px;
+  box-sizing: border-box;
+}
+
+.professional-credential img {
+  width: 88px;
+  height: auto;
+  flex-shrink: 0;
+}
+
+.credential-details {
+  text-align: left;
+}
+
+.credential-title {
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.5;
+  margin: 0 0 6px;
+}
+
+.credential-issuer {
+  font-size: 0.85rem;
+  margin: 0 0 8px;
+  opacity: 0.8;
+}
+
+.credential-details a {
+  font-size: 0.85rem;
+  color: inherit;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .professional-credential {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .credential-details {
+    text-align: center;
+  }
+}
